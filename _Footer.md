@@ -1,0 +1,1 @@
+Want to make a change? Open an [issue](https://github.com/willtheorangeguy/willtheorangeguy.github.io/issues)!

@@ -1,4 +1,4 @@
-**Want a basic overview?** Read the [`README.md`](https://github.com/willtheorangeguy/willtheorangeguy.github.io#readme). 
+**Want a basic overview?** Read the [`README`](https://github.com/willtheorangeguy/willtheorangeguy.github.io#readme). 
 
 **Want to download the project?** Head to the [Releases](https://github.com/willtheorangeguy/willtheorangeguy.github.io/releases/latest) page. 
 
